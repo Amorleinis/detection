@@ -1,0 +1,29 @@
+[
+  {
+    "timestamp": "2024-01-15T10:30:00Z",
+    "source_ip": "192.168.1.100",
+    "dest_ip": "10.0.0.50",
+    "dest_port": 4444,
+    "protocol": "TCP",
+    "event_type": "suspicious_outbound_connection",
+    "severity": "HIGH"
+  },
+  {
+    "timestamp": "2024-01-15T10:35:00Z",
+    "source_ip": "192.168.1.105",
+    "dest_ip": "203.0.113.45",
+    "dest_port": 80,
+    "protocol": "HTTP",
+    "event_type": "sql_injection_attempt",
+    "severity": "CRITICAL",
+    "payload": "' OR 1=1--"
+  },
+  {
+    "timestamp": "2024-01-15T10:40:00Z",
+    "user": "admin",
+    "action": "multiple_failed_logins",
+    "count": 15,
+    "event_type": "brute_force_attempt",
+    "severity": "MEDIUM"
+  }
+]

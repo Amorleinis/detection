@@ -2,6 +2,20 @@
 
 **Standalone ML-Powered Threat Detection with Multi-Method Analysis**
 
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
+[![GitHub](https://img.shields.io/github/stars/Amorleinis/threat-detection-engine?style=social)](https://github.com/Amorleinis/threat-detection-engine)
+
+**By CyberGuard Industries - Lance Brady & AI Collaboration**
+
+## Quick Access
+
+<p align="center">
+  <img src="repository_qr.png" alt="Scan to visit repository" width="200"/>
+  <br>
+  <em>Scan to visit this repository on GitHub</em>
+</p>
+
 ## Overview
 
 The Threat Detection Engine provides advanced threat detection using:
